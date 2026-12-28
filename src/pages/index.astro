@@ -647,4 +647,34 @@ cd volks-typo</code></pre>
       font-size: 2rem;
     }
   }
-</style>
+
+@media (max-width: 768px) {
+  .typography-samples {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  .type-sample {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    overflow-wrap: anywhere;
+  }
+
+  .sample-h1 {
+    font-size: clamp(1.5rem, 7vw, 2.5rem);
+    letter-spacing: 0.08em;
+  }
+
+  .sample-h2 {
+    font-size: 1.5rem;
+  }
+
+  .sample-code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}</style>
