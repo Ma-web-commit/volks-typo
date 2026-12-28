@@ -1,12 +1,23 @@
 ---
-title: "Building Modernist Layouts with CSS Grid"
-date: "2025-06-06"
-description: "How CSS Grid enables us to create layouts inspired by Bauhaus and constructivist design"
-excerpt: "CSS Grid isn't just a layout tool—it's a design philosophy made manifest in code. Learn how to create modernist-inspired layouts that would make Mondrian proud."
-categories: ["Web Development", "Design", "CSS"]
-tags: ["CSS Grid", "Layout", "Modernism", "Frontend"]
+title: my first test article
+date: 2025-06-06
+description: >-
+  How CSS Grid enables us to create layouts inspired by Bauhaus and
+  constructivist design
+excerpt: >-
+  CSS Grid isn't just a layout tool—it's a design philosophy made manifest in
+  code. Learn how to create modernist-inspired layouts that would make Mondrian
+  proud.
+categories:
+  - Web Development
+  - Design
+  - CSS
+tags:
+  - Modernism
+  - CSS Grid
+  - Layout
+  - Frontend
 ---
-
 # Building Modernist Layouts with CSS Grid
 
 The modernist designers of the early 20th century worked with rulers, T-squares, and careful mathematical calculations. Today, we have CSS Grid—a tool that would have seemed like magic to the Bauhaus masters, yet one that perfectly embodies their systematic approach to design.
