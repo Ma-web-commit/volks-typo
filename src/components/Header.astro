@@ -18,7 +18,7 @@ const { base = '' } = Astro.site ? { base: import.meta.env.BASE_URL } : { base: 
     
     <div class="site-title">
       <a href={base}>
-<span>{config.title}</span>
+<span style="font-family: var(--font-heading-primary); font-size: clamp(18px, 3vw, 32px); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--color-accent);">{config.title}</span>
       </a>
     </div>
     
