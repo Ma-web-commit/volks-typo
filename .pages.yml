@@ -1,3 +1,7 @@
+media:
+  input: public/images
+  output: /images
+
 content:
   - name: blog
     label: Blog
@@ -21,3 +25,4 @@ content:
         list: true
       - name: body
         type: rich-text
+        
