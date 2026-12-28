@@ -110,4 +110,18 @@ const { title, description, showSidebar = true, image, type, publishedTime, cano
       padding-top: calc(var(--grid-unit) * 3);
     }
   }
+@media (max-width: 768px) {
+  .site-wrapper,
+  .main-content,
+  .content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .main-content.with-sidebar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 </style>
