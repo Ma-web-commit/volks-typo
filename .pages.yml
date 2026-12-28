@@ -1,0 +1,23 @@
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: src/content/blog
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: description
+        type: string
+      - name: excerpt
+        type: string
+      - name: categories
+        type: string
+        list: true
+      - name: tags
+        type: string
+        list: true
+      - name: body
+        type: rich-text
