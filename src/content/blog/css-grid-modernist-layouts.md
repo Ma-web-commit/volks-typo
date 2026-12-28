@@ -402,6 +402,8 @@ CSS Grid isn't just about creating layouts—it's about embodying design princip
 
 The modernist designers believed that good design could improve society. While that might seem grandiose, there's truth in the idea that well-structured, accessible layouts make information more democratic and usable.
 
+![](/images/Face.png)
+
 ## Conclusion: The Grid as Liberation
 
 The Bauhaus designers saw the grid not as a constraint but as liberation—a way to free design from arbitrary decisions and create truly functional beauty. CSS Grid gives us that same freedom today.
