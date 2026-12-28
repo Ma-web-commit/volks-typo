@@ -17,22 +17,16 @@ export interface SiteConfig {
 }
 
 export const config: SiteConfig = {
-  title: "Volks-Typo",
-  description: "A blog exploring the intersection of design, typography, and history",
+  title: "Miglena Terry",
+  description: "Positive psychology and the psychology of being human.",
   author: {
-    name: "Your Name",
-    bio: "Writer, designer, and explorer of aesthetic tensions between past and present.",
-    // avatar: "/images/avatar.jpg" // Uncomment and add your avatar image to public/images/
+    name: "Miglena Terry",
+    bio: "Exploring psychology, human nature, wellbeing and what it means to live a meaningful life.",
+    avatar: "/images/Face.png"
   },
-  social: {
-    github: "https://github.com/yourusername",
-    twitter: "https://twitter.com/yourusername",
-    linkedin: "https://linkedin.com/in/yourusername",
-    email: "your.email@example.com"
-  },
-  siteUrl: "https://volks-typo.example.com"
+  social: {},
+  siteUrl: "https://volks-typo-4mo.pages.dev"
 };
 
-// Export constants for SEO component
 export const SITE_TITLE = config.title;
 export const SITE_DESCRIPTION = config.description;
